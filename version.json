@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "download_url": "https://github.com/hoangnguyenfilmreal-source/gdrive-turbo-releases/releases/download/v1.1.0/Hoang-Nguyen-GDrive-Turbo.zip",
-  "notes": "Cập nhật tính năng tự động cập nhật trong app"
+  "version": "1.4.0",
+  "download_url": "https://github.com/hoangnguyenfilmreal-source/gdrive-turbo-releases/releases/download/v1.4.0/Hoang-Nguyen-GDrive-Turbo-v1.4.0.zip",
+  "notes": "Thêm đăng nhập nhiều tài khoản Google Drive, lưu hàng đợi và tiếp tục download khi tắt app đột ngột"
 }
